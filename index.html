@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <style>
+        /* 
+           Clean, minimal CSS included directly in the file 
+           so you only have one file to manage. 
+        */
+        :root {
+            --primary-color: #2563eb;
+            --text-color: #333333;
+            --bg-color: #ffffff;
+            --section-bg: #f8fafc;
+            --border-color: #e2e8f0;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+        }
+
+        /* Layout constraints */
+        main {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            margin: 4rem 0;
+        }
+
+        /* Typography */
+        h1, h2, h3 {
+            line-height: 1.2;
+        }
+
+        h2 {
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Header / Hero Section */
+        header {
+            background-color: var(--section-bg);
+            padding: 4rem 20px;
+            text-align: center;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        header h1 {
+            margin: 0 0 0.5rem 0;
+            font-size: 2.5rem;
+        }
+
+        .role {
+            font-size: 1.25rem;
+            color: #64748b;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Grid for Projects and Tech Stack */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        /* Cards */
+        .card {
+            border: 1px solid var(--border-color);
+            padding: 1.5rem;
+            border-radius: 8px;
+            background: white;
+        }
+
+        .card h3 {
+            margin-top: 0;
+        }
+
+        /* Skills Tags */
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+
+        .tag {
+            background: var(--section-bg);
+            border: 1px solid var(--border-color);
+            padding: 0.2rem 0.6rem;
+            border-radius: 16px;
+            font-size: 0.85rem;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background-color: var(--section-bg);
+            border-top: 1px solid var(--border-color);
+            margin-top: 4rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO SECTION -->
+    <header>
+        <h1>[Your Name]</h1>
+        <div class="role">[Your Job Title / Role]</div>
+        <p>[A short 1-2 sentence bio about who you are, what you specialize in, and what you are looking to do next.]</p>
+    </header>
+
+    <main>
+        <!-- TECH STACK SECTION -->
+        <section id="tech-stack">
+            <h2>Tech Stack</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Languages</h3>
+                    <p>[HTML, CSS, JavaScript, Python...]</p>
+                </div>
+                <div class="card">
+                    <h3>Frameworks</h3>
+                    <p>[React, Node.js, Bootstrap...]</p>
+                </div>
+                <div class="card">
+                    <h3>Tools</h3>
+                    <p>[Git, Docker, Figma...]</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE SECTION -->
+        <section id="experience">
+            <h2>Experience</h2>
+            
+            <div class="job" style="margin-bottom: 2rem;">
+                <h3 style="margin-bottom: 0.2rem;">[Current/Recent Job Title]</h3>
+                <div style="color: #64748b; margin-bottom: 0.5rem;">[Company Name] | <em>[Start Date] – [End Date]</em></div>
+                <ul>
+                    <li>[Action verb] + [What you did] + [Impact or Result].</li>
+                    <li>Developed [Feature] using [Technology] to improve [Metric].</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <h3 style="margin-bottom: 0.2rem;">[Previous Job Title]</h3>
+                <div style="color: #64748b; margin-bottom: 0.5rem;">[Previous Company] | <em>[Start Date] – [End Date]</em></div>
+                <ul>
+                    <li>[Action verb] + [What you did] + [Impact or Result].</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="grid">
+                
+                <div class="card">
+                    <h3><a href="[Link to live project or GitHub]" target="_blank">[Project Name 1]</a></h3>
+                    <p>[Short description of what the project does, the problem it solves, and your specific role in building it.]</p>
+                    <div class="tags">
+                        <span class="tag">[Tech 1]</span> 
+                        <span class="tag">[Tech 2]</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3><a href="[Link to live project or GitHub]" target="_blank">[Project Name 2]</a></h3>
+                    <p>[Short description of what the project does, the problem it solves, and your specific role in building it.]</p>
+                    <div class="tags">
+                        <span class="tag">[Tech 1]</span> 
+                        <span class="tag">[Tech 2]</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>I'm currently open for new opportunities. Feel free to reach out!</p>
+            <ul>
+                <li>Email: <a href="mailto:[your.email@example.com]">[your.email@example.com]</a></li>
+                <li>GitHub: <a href="[Your GitHub URL]" target="_blank">[github.com/yourusername]</a></li>
+                <li>LinkedIn: <a href="[Your LinkedIn URL]" target="_blank">[linkedin.com/in/yourusername]</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 [Your Name]. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
