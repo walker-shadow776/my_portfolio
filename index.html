@@ -1,196 +1,171 @@
-<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html><html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
-    <style>
-        /* 
-           Clean, minimal CSS included directly in the file 
-           so you only have one file to manage. 
-        */
-        :root {
-            --primary-color: #2563eb;
-            --text-color: #333333;
-            --bg-color: #ffffff;
-            --section-bg: #f8fafc;
-            --border-color: #e2e8f0;
-        }
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Portfolio of Ayedun Caleb-Ephriam, a student learning Python and Java.">
 
-        body {
-            font-family: system-ui, -apple-system, sans-serif;
-            line-height: 1.6;
-            margin: 0;
-            padding: 0;
-            color: var(--text-color);
-            background-color: var(--bg-color);
-        }
+<title>Caleb | Portfolio</title>
 
-        /* Layout constraints */
-        main {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 0 20px;
-        }
+<link rel="stylesheet" href="style.css">
 
-        section {
-            margin: 4rem 0;
-        }
+</head><body><!-- NAVIGATION -->
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="#home" class="logo">Caleb</a>
 
-        /* Typography */
-        h1, h2, h3 {
-            line-height: 1.2;
-        }
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu">
+            ☰
+        </button>
 
-        h2 {
-            border-bottom: 2px solid var(--border-color);
-            padding-bottom: 0.5rem;
-            margin-bottom: 1.5rem;
-        }
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#tech-stack">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+</nav>
 
-        a {
-            color: var(--primary-color);
-            text-decoration: none;
-        }
 
-        a:hover {
-            text-decoration: underline;
-        }
+<!-- HERO SECTION -->
+<header id="home">
+    <div class="hero-content">
+        <p class="greeting">Hello, I'm</p>
 
-        /* Header / Hero Section */
-        header {
-            background-color: var(--section-bg);
-            padding: 4rem 20px;
-            text-align: center;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        header h1 {
-            margin: 0 0 0.5rem 0;
-            font-size: 2.5rem;
-        }
-
-        .role {
-            font-size: 1.25rem;
-            color: #64748b;
-            margin-bottom: 1.5rem;
-        }
-
-        /* Grid for Projects and Tech Stack */
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 1.5rem;
-        }
-
-        /* Cards */
-        .card {
-            border: 1px solid var(--border-color);
-            padding: 1.5rem;
-            border-radius: 8px;
-            background: white;
-        }
-
-        .card h3 {
-            margin-top: 0;
-        }
-
-        /* Skills Tags */
-        .tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.5rem;
-            margin-top: 1rem;
-        }
-
-        .tag {
-            background: var(--section-bg);
-            border: 1px solid var(--border-color);
-            padding: 0.2rem 0.6rem;
-            border-radius: 16px;
-            font-size: 0.85rem;
-        }
-
-        /* Footer */
-        footer {
-            text-align: center;
-            padding: 2rem;
-            background-color: var(--section-bg);
-            border-top: 1px solid var(--border-color);
-            margin-top: 4rem;
-        }
-    </style>
-</head>
-<body>
-
-    <!-- HERO SECTION -->
-    <header>
         <h1>Ayedun Caleb-Ephriam</h1>
-        <div class="role">[Student]</div>
-    </header>
 
-    <main>
-        <!-- TECH STACK SECTION -->
-        <section id="tech-stack">
-            <h2>Tech Stack</h2>
-            <div class="grid">
-                <div class="card">
-                    <h3>Languages</h3>
-                        <p>Python, JAVA</p>
+        <p class="role">
+            Computer Science Student & Beginner Programmer
+        </p>
+
+        <p class="hero-text">
+            I'm currently learning Python and Java and building my programming skills
+            through practical projects.
+        </p>
+
+        <a href="#projects" class="btn">View My Projects</a>
+    </div>
+</header>
+
+
+<main>
+
+    <!-- TECH STACK -->
+    <section id="tech-stack">
+        <h2>Tech Stack</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <h3>Languages</h3>
+                <p>Python, Java</p>
+
+                <div class="tags">
+                    <span class="tag">Python</span>
+                    <span class="tag">Java</span>
                 </div>
-            
-                <div class="card">
-                    <h3>Tools</h3>
-                    <p>GitHub</p>
+            </div>
+
+            <div class="card">
+                <h3>Tools</h3>
+                <p>GitHub</p>
+
+                <div class="tags">
+                    <span class="tag">GitHub</span>
                 </div>
             </div>
-        </section>
 
-        <!-- EXPERIENCE SECTION -->
-        <section id="experience">
-            <h2>Experience</h2>
-            
-            <div class="job" style="margin-bottom: 2rem;">
-                <h3 style="margin-bottom: 0.2rem;">JAVA / beginner</h3>
-            </div>
+        </div>
+    </section>
 
-            <div class="job">
-                <h3 style="margin-bottom: 0.2rem;">PYTHON / beginner</h3>
-            </div>
-        </section>
 
-        <!-- PROJECTS SECTION -->
-        <section id="projects">
-            <h2>Projects</h2>
-            <div class="grid">
-                
-                <div class="card">
-                    <h3><a href="[Link to live project or GitHub]" target="_blank">Calculator</a></h3>
-                    <p>calculator for simple arithmetic additionand subtraction, multiplication and divisions</p>
-                    <div class="tags">
-                        <span class="tag">Python</span>
-                    </div>
+    <!-- EXPERIENCE -->
+    <section id="experience">
+        <h2>Experience</h2>
+
+        <div class="experience-item">
+            <h3>Java</h3>
+            <p>Beginner</p>
+        </div>
+
+        <div class="experience-item">
+            <h3>Python</h3>
+            <p>Beginner</p>
+        </div>
+    </section>
+
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="grid">
+
+            <div class="card project-card">
+                <h3>
+                    <a href="#" target="_blank" rel="noopener noreferrer">
+                        Calculator
+                    </a>
+                </h3>
+
+                <p>
+                    A simple calculator that performs basic arithmetic operations
+                    including addition, subtraction, multiplication and division.
+                </p>
+
+                <div class="tags">
+                    <span class="tag">Python</span>
                 </div>
-
-
             </div>
-        </section>
 
-        <!-- CONTACT SECTION -->
-        <section id="contact">
-            <h2>Contact</h2>
-            <p>I'm currently open for new opportunities. Feel free to reach out!</p>
-            <ul>
-                <li>Email: <a href="mailto:walkershadow776@gmail.com">walkershadow776@gmail.com</a></li>
-                <li>GitHub: <a href="[Your GitHub URL]" target="_blank">github.com/walker-shadow776</a></li>
-            </ul>
-        </section>
-    </main>
+        </div>
+    </section>
 
-    <!-- FOOTER -->
-    <footer>
-        <p>&copy; 2026 Caleb. All rights reserved.</p>
-    </footer>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <h2>Contact</h2>
+
+        <p>
+            I'm currently open to learning opportunities, collaborations and
+            beginner-friendly programming projects.
+        </p>
+
+        <div class="contact-links">
+
+            <p>
+                <strong>Email:</strong>
+                <a href="mailto:walkershadow776@gmail.com">
+                    walkershadow776@gmail.com
+                </a>
+            </p>
+
+            <p>
+                <strong>GitHub:</strong>
+                <a
+                    href="https://github.com/walker-shadow776"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    github.com/walker-shadow776
+                </a>
+            </p>
+
+        </div>
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer>
+    <p>
+        &copy; <span id="year"></span> Caleb. All rights reserved.
+    </p>
+</footer>
+
+
+<script src="script.js"></script>
 
 </body>
 </html>
