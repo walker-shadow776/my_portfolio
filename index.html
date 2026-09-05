@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <style>
+        /* 
+           Clean, minimal CSS included directly in the file 
+           so you only have one file to manage. 
+        */
+        :root {
+            --primary-color: #2563eb;
+            --text-color: #333333;
+            --bg-color: #ffffff;
+            --section-bg: #f8fafc;
+            --border-color: #e2e8f0;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+        }
+
+        /* Layout constraints */
+        main {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            margin: 4rem 0;
+        }
+
+        /* Typography */
+        h1, h2, h3 {
+            line-height: 1.2;
+        }
+
+        h2 {
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Header / Hero Section */
+        header {
+            background-color: var(--section-bg);
+            padding: 4rem 20px;
+            text-align: center;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        header h1 {
+            margin: 0 0 0.5rem 0;
+            font-size: 2.5rem;
+        }
+
+        .role {
+            font-size: 1.25rem;
+            color: #64748b;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Grid for Projects and Tech Stack */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        /* Cards */
+        .card {
+            border: 1px solid var(--border-color);
+            padding: 1.5rem;
+            border-radius: 8px;
+            background: white;
+        }
+
+        .card h3 {
+            margin-top: 0;
+        }
+
+        /* Skills Tags */
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+
+        .tag {
+            background: var(--section-bg);
+            border: 1px solid var(--border-color);
+            padding: 0.2rem 0.6rem;
+            border-radius: 16px;
+            font-size: 0.85rem;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background-color: var(--section-bg);
+            border-top: 1px solid var(--border-color);
+            margin-top: 4rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO SECTION -->
+    <header>
+        <h1>Ayedun Caleb-Ephriam</h1>
+        <div class="role">[Student]</div>
+    </header>
+
+    <main>
+        <!-- TECH STACK SECTION -->
+        <section id="tech-stack">
+            <h2>Tech Stack</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Languages</h3>
+                        <p>Python, JAVA</p>
+                </div>
+            
+                <div class="card">
+                    <h3>Tools</h3>
+                    <p>GitHub</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE SECTION -->
+        <section id="experience">
+            <h2>Experience</h2>
+            
+            <div class="job" style="margin-bottom: 2rem;">
+                <h3 style="margin-bottom: 0.2rem;">JAVA / beginner</h3>
+            </div>
+
+            <div class="job">
+                <h3 style="margin-bottom: 0.2rem;">PYTHON / beginner</h3>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="grid">
+                
+                <div class="card">
+                    <h3><a href="[Link to live project or GitHub]" target="_blank">Calculator</a></h3>
+                    <p>calculator for simple arithmetic additionand subtraction, multiplication and divisions</p>
+                    <div class="tags">
+                        <span class="tag">Python</span>
+                    </div>
+                </div>
+
+
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>I'm currently open for new opportunities. Feel free to reach out!</p>
+            <ul>
+                <li>Email: <a href="mailto:walkershadow776@gmail.com">walkershadow776@gmail.com</a></li>
+                <li>GitHub: <a href="[Your GitHub URL]" target="_blank">github.com/walker-shadow776</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Caleb. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
